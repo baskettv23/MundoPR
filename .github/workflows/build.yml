@@ -5,6 +5,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -31,8 +34,19 @@ jobs:
       - name: Compilar APK (debug)
         run: gradle assembleDebug --no-daemon --stacktrace
 
-      - name: Subir APK
+      - name: Renombrar APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk MundoPR.apk
+
+      - name: Subir APK (artefacto)
         uses: actions/upload-artifact@v4
         with:
           name: MundoPR-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: MundoPR.apk
+
+      - name: Publicar APK como Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Mundo PR (última versión)
+          body: APK de Mundo PR compilada automáticamente. Descarga MundoPR.apk e instálala.
+          files: MundoPR.apk
