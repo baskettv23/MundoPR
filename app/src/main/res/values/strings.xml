@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mundo PR</string>
+    <string name="tab_home">Inicio</string>
+    <string name="tab_live">En directo</string>
+    <string name="tab_catalog">Catálogo</string>
+    <string name="tab_fav">Favoritos</string>
+    <string name="tab_more">Más</string>
+
+    <string name="discover">Descubrir</string>
+    <string name="my_sources">Mis fuentes</string>
+    <string name="application">Aplicación</string>
+    <string name="change_server">Cambiar de servidor</string>
+    <string name="my_lists">Mis listas M3U</string>
+    <string name="settings">Ajustes</string>
+    <string name="add_m3u">+ M3U</string>
+    <string name="servers">Servidores</string>
+    <string name="close">Cerrar</string>
+    <string name="active">Activo</string>
+    <string name="loading">Cargando…</string>
+    <string name="users_online">usuarios conectados</string>
+
+    <string name="add_list_title">Añadir lista</string>
+    <string name="list_name">Nombre (ej. Server 1, España, Latino)</string>
+    <string name="list_url">URL M3U o Xtream (get.php…)</string>
+    <string name="xtream_host">Servidor (http://host:puerto)</string>
+    <string name="xtream_user">Usuario</string>
+    <string name="xtream_pass">Contraseña</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="search">Buscar</string>
+    <string name="no_lists">No hay listas todavía. Toca + M3U para añadir una.</string>
+    <string name="empty_content">Selecciona o añade una lista para ver contenido.</string>
+
+    <string name="cat_live">TV en vivo</string>
+    <string name="cat_movies">Películas</string>
+    <string name="cat_series">Series</string>
+
+    <string name="settings_subtitle">Personaliza Mundo PR</string>
+    <string name="set_language">Idioma</string>
+    <string name="set_language_sub">Elegir el idioma de la aplicación</string>
+    <string name="set_player">Reproductor de vídeo</string>
+    <string name="set_player_sub">ExoPlayer</string>
+    <string name="set_parental">Control parental</string>
+    <string name="set_parental_sub">Ocultar categorías para adultos con un código</string>
+    <string name="set_clear">Borrar listas guardadas</string>
+    <string name="set_clear_sub">Elimina todas tus listas del teléfono</string>
+</resources>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_list_title"
+            android:textColor="@color/text"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:paddingBottom="14dp" />
+
+        <EditText
+            android:id="@+id/inName"
+            style="@style/Field"
+            android:hint="@string/list_name" />
+
+        <EditText
+            android:id="@+id/inUrl"
+            style="@style/Field"
+            android:hint="@string/list_url"
+            android:inputType="textUri" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="— o Xtream —"
+            android:textColor="@color/text_dim"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:gravity="center"
+            android:layout_gravity="center" />
+
+        <EditText
+            android:id="@+id/inHost"
+            style="@style/Field"
+            android:hint="@string/xtream_host"
+            android:inputType="textUri" />
+
+        <EditText
+            android:id="@+id/inUser"
+            style="@style/Field"
+            android:hint="@string/xtream_user" />
+
+        <EditText
+            android:id="@+id/inPass"
+            style="@style/Field"
+            android:hint="@string/xtream_pass" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="10dp">
+            <TextView
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/cancel"
+                android:textColor="@color/text"
+                android:background="@drawable/bg_pill"
+                android:layout_marginEnd="8dp"
+                android:clickable="true"
+                android:focusable="true" />
+            <TextView
+                android:id="@+id/btnSave"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/save"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@drawable/bg_pill_accent"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

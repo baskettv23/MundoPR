@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView style="@style/Header" android:text="@string/my_sources" />
+
+        <LinearLayout android:id="@+id/rowServers" style="@style/MenuCard">
+            <ImageView style="@style/MenuIcon" android:src="@drawable/ic_globe" />
+            <LinearLayout style="@style/MenuText">
+                <TextView style="@style/MenuTitle" android:text="@string/change_server" />
+                <TextView android:id="@+id/serverSub" style="@style/MenuSub" android:text="—" />
+            </LinearLayout>
+            <ImageView style="@style/MenuChevron" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/rowLists" style="@style/MenuCard">
+            <ImageView style="@style/MenuIcon" android:src="@drawable/ic_list" />
+            <LinearLayout style="@style/MenuText">
+                <TextView style="@style/MenuTitle" android:text="@string/my_lists" />
+                <TextView android:id="@+id/listsSub" style="@style/MenuSub" android:text="0 listas" />
+            </LinearLayout>
+            <ImageView style="@style/MenuChevron" />
+        </LinearLayout>
+
+        <TextView style="@style/Header" android:text="@string/application" />
+
+        <LinearLayout android:id="@+id/rowSettings" style="@style/MenuCard">
+            <ImageView style="@style/MenuIcon" android:src="@drawable/ic_settings" />
+            <LinearLayout style="@style/MenuText">
+                <TextView style="@style/MenuTitle" android:text="@string/settings" />
+                <TextView style="@style/MenuSub" android:text="@string/settings_subtitle" />
+            </LinearLayout>
+            <ImageView style="@style/MenuChevron" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/usersOnline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="24dp"
+            android:text=""
+            android:textColor="@color/text_dim"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

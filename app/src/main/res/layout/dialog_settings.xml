@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="18dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings"
+        android:textColor="@color/text"
+        android:textStyle="bold"
+        android:textSize="26sp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_subtitle"
+        android:textColor="@color/text_dim"
+        android:textSize="15sp"
+        android:paddingBottom="12dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:minHeight="260dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout android:id="@+id/setLanguage" style="@style/MenuCard">
+                <LinearLayout style="@style/MenuText">
+                    <TextView style="@style/MenuTitle" android:text="@string/set_language" />
+                    <TextView android:id="@+id/langValue" style="@style/MenuSub" android:text="Español" />
+                </LinearLayout>
+                <ImageView style="@style/MenuChevron" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/setPlayer" style="@style/MenuCard">
+                <LinearLayout style="@style/MenuText">
+                    <TextView style="@style/MenuTitle" android:text="@string/set_player" />
+                    <TextView style="@style/MenuSub" android:text="@string/set_player_sub" />
+                </LinearLayout>
+                <ImageView style="@style/MenuChevron" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/setParental" style="@style/MenuCard">
+                <LinearLayout style="@style/MenuText">
+                    <TextView style="@style/MenuTitle" android:text="@string/set_parental" />
+                    <TextView android:id="@+id/parentalValue" style="@style/MenuSub" android:text="@string/set_parental_sub" />
+                </LinearLayout>
+                <ImageView style="@style/MenuChevron" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/setClear" style="@style/MenuCard">
+                <LinearLayout style="@style/MenuText">
+                    <TextView style="@style/MenuTitle" android:text="@string/set_clear" />
+                    <TextView style="@style/MenuSub" android:text="@string/set_clear_sub" />
+                </LinearLayout>
+                <ImageView style="@style/MenuChevron" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/setClose"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:text="@string/close"
+        android:textColor="@color/accent"
+        android:textStyle="bold"
+        android:textSize="17sp"
+        android:clickable="true"
+        android:focusable="true" />
+</LinearLayout>
